@@ -8,7 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:helloword/main.dart';
+import 'package:flutteralf/main.dart';
 
 void main() {
   testWidgets('Login to Home smoke test', (WidgetTester tester) async {

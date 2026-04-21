@@ -1,6 +1,6 @@
 {
-    "name": "helloword",
-    "short_name": "helloword",
+"name": "FlutterAlf",
+"short_name": "flutteralf",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

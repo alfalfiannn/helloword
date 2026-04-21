@@ -1,15 +1,12 @@
-# Flutter Asset Fix Progress
+# Project Rename to FlutterAlf - TODO Steps
 
-# Flutter Asset Fix - ✅ COMPLETED
+**Completed:**
+- [x] All file edits for project rename
+- [x] flutter clean && flutter pub get
 
-**Semua steps selesai:**
-- ✅ `pubspec.yaml` sudah ada `assets: - assets/images/`
-- ✅ `lib/pubspec.yaml` dihapus 
-- ✅ `flutter pub get` sukses
-- ✅ `flutter run -d chrome` sedang jalan (lihat terminal)
+**Remaining:**
+1. Complete remaining macOS scheme edits if needed (minor)
+2. git add . && git commit -m "Rename project from helloword to flutteralf across all platforms" && git push
+3. On GitHub: Go to https://github.com/alfalfiannn/helloword → Settings → General → Repository name → "flutteralf" → Rename. URL becomes https://github.com/alfalfiannn/flutteralf.git
+4. Test: flutter run -d chrome / windows / etc.
 
-**Error "Unable to load asset: assets/images/logo.png" sudah FIXED!**
-
-Logo akan muncul di SplashScreen → WelcomeScreen.
-
-Terminal aktif: `flutter run -d chrome` (hot reload dengan `r`).
